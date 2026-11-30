@@ -1,0 +1,17 @@
+
+=== round 1 (seed 11): 32 random starts at T = 11.9159 ===
+  best screened φ = 2.36e-03; long polish: φ = 4.64e-05 at T = 11.9159 (ok)
+  polish pass 1: φ = 1.45e-12 (ok)
+  → gate: T = 11.9159, φ = 1.45e-12
+
+=== basin descent from T = 11.9159 (φ = 1.4e-12) ===
+  T = 11.8959  φ = 3.2e-11  gate
+  T = 11.8599  φ = 5.1e-13  gate
+  T = 11.7951  φ = -1.4e-13  gate
+  T = 11.6785  φ = 1.5e-05  no gate
+  first failure at T = 11.6785; bisecting 0.1166 wide
+    T = 11.7368  φ = 2.8e-06  no
+    T = 11.7659  φ = 3.3e-07  no
+    T = 11.7805  φ = 4.7e-10  gate
+    T = 11.7732  φ = 8.8e-08  no
+    T = 11.7769  φ = 2.5e-08  no

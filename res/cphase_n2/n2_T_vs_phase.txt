@@ -1,0 +1,49 @@
+# C-Φ, n_qubits = 2 (k = 1 control qubits), T window [2.0, 10.0], stall_iters = 200, success_tol = 0.0001, refine_tol = 1.0e-8, n_random = 32
+# Φ < π rule: the warm start is run alone and accepted (source = warm) if it reaches a gate with T* below the previous phase's T*; otherwise cold starts are run with it (source = cold, or warm if no cold run beat it)
+# Φ/π  T*Ω  infidelity  gate  source  warm T*  warm gate  cold hits  cold runs  decision
+1.0000  7.6108  9.50e-09  true   cold    -  -      20  32  anchor: cold search
+0.9750  7.5995  9.86e-09  true   cold    7.6201  true   18  32  warm rejected (T* not below the previous phase): cold starts run
+0.9500  7.5863  9.65e-09  true   warm    7.5863  true   0  0  warm accepted: gate with T* below the previous phase
+0.9250  7.5711  9.42e-09  true   warm    7.5711  true   0  0  warm accepted: gate with T* below the previous phase
+0.9000  7.5538  9.18e-09  true   warm    7.5538  true   0  0  warm accepted: gate with T* below the previous phase
+0.8750  7.5346  8.94e-09  true   warm    7.5346  true   0  0  warm accepted: gate with T* below the previous phase
+0.8500  7.5133  8.69e-09  true   warm    7.5133  true   0  0  warm accepted: gate with T* below the previous phase
+0.8250  7.4900  9.85e-09  true   warm    7.4900  true   0  0  warm accepted: gate with T* below the previous phase
+0.8000  7.4647  9.54e-09  true   warm    7.4647  true   0  0  warm accepted: gate with T* below the previous phase
+0.7750  7.4373  9.24e-09  true   warm    7.4373  true   0  0  warm accepted: gate with T* below the previous phase
+0.7500  7.4078  8.92e-09  true   warm    7.4078  true   0  0  warm accepted: gate with T* below the previous phase
+0.7250  7.3760  9.94e-09  true   warm    7.3760  true   0  0  warm accepted: gate with T* below the previous phase
+0.7000  7.3420  9.56e-09  true   warm    7.3420  true   0  0  warm accepted: gate with T* below the previous phase
+0.6750  7.3058  9.19e-09  true   warm    7.3058  true   0  0  warm accepted: gate with T* below the previous phase
+0.6500  7.2671  8.81e-09  true   warm    7.2671  true   0  0  warm accepted: gate with T* below the previous phase
+0.6250  7.2258  9.64e-09  true   warm    7.2258  true   0  0  warm accepted: gate with T* below the previous phase
+0.6000  7.1820  9.19e-09  true   warm    7.1820  true   0  0  warm accepted: gate with T* below the previous phase
+0.5750  7.1354  9.93e-09  true   warm    7.1354  true   0  0  warm accepted: gate with T* below the previous phase
+0.5500  7.0860  9.46e-09  true   warm    7.0860  true   0  0  warm accepted: gate with T* below the previous phase
+0.5250  7.0333  8.95e-09  true   warm    7.0333  true   0  0  warm accepted: gate with T* below the previous phase
+0.5000  6.9774  9.50e-09  true   warm    6.9774  true   0  0  warm accepted: gate with T* below the previous phase
+0.4750  6.9180  9.99e-09  true   warm    6.9180  true   0  0  warm accepted: gate with T* below the previous phase
+0.4500  6.8547  9.37e-09  true   warm    6.8547  true   0  0  warm accepted: gate with T* below the previous phase
+0.4250  6.7872  9.71e-09  true   warm    6.7872  true   0  0  warm accepted: gate with T* below the previous phase
+0.4000  6.7152  9.94e-09  true   warm    6.7152  true   0  0  warm accepted: gate with T* below the previous phase
+0.3750  6.6383  9.22e-09  true   warm    6.6383  true   0  0  warm accepted: gate with T* below the previous phase
+0.3500  6.5556  9.29e-09  true   warm    6.5556  true   0  0  warm accepted: gate with T* below the previous phase
+0.3250  6.4668  9.29e-09  true   warm    6.4668  true   0  0  warm accepted: gate with T* below the previous phase
+0.3000  6.3707  9.91e-09  true   warm    6.3707  true   0  0  warm accepted: gate with T* below the previous phase
+0.2750  6.2666  9.63e-09  true   warm    6.2666  true   0  0  warm accepted: gate with T* below the previous phase
+0.2500  6.1531  9.92e-09  true   warm    6.1531  true   0  0  warm accepted: gate with T* below the previous phase
+0.2250  6.0279  9.89e-09  true   warm    6.0279  true   0  0  warm accepted: gate with T* below the previous phase
+0.2000  5.8894  9.68e-09  true   warm    5.8894  true   0  0  warm accepted: gate with T* below the previous phase
+0.1750  5.7344  9.74e-09  true   warm    5.7344  true   0  0  warm accepted: gate with T* below the previous phase
+0.1500  5.5571  9.75e-09  true   warm    5.5571  true   0  0  warm accepted: gate with T* below the previous phase
+0.1250  5.3521  9.72e-09  true   warm    5.3521  true   0  0  warm accepted: gate with T* below the previous phase
+0.1000  5.1086  9.68e-09  true   warm    5.1086  true   0  0  warm accepted: gate with T* below the previous phase
+0.0900  4.9967  9.77e-09  true   warm    4.9967  true   0  0  warm accepted: gate with T* below the previous phase
+0.0800  4.8692  9.90e-09  true   warm    4.8692  true   0  0  warm accepted: gate with T* below the previous phase
+0.0700  4.7308  9.77e-09  true   warm    4.7308  true   0  0  warm accepted: gate with T* below the previous phase
+0.0600  4.5741  9.90e-09  true   warm    4.5741  true   0  0  warm accepted: gate with T* below the previous phase
+0.0500  4.3941  9.83e-09  true   warm    4.3941  true   0  0  warm accepted: gate with T* below the previous phase
+0.0400  4.1802  9.98e-09  true   warm    4.1802  true   0  0  warm accepted: gate with T* below the previous phase
+0.0300  3.9177  9.88e-09  true   warm    3.9177  true   0  0  warm accepted: gate with T* below the previous phase
+0.0200  3.5672  9.90e-09  true   warm    3.5672  true   0  0  warm accepted: gate with T* below the previous phase
+0.0100  3.0279  9.99e-09  true   warm    3.0279  true   0  0  warm accepted: gate with T* below the previous phase

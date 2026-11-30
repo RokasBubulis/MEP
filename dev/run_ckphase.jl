@@ -6,18 +6,18 @@
 include(joinpath(@__DIR__, "ckphase.jl"))
 
 # inputs
-n_qubits = 2                # control qubits k = n_qubits - 1
+n_qubits = 4                # control qubits k = n_qubits - 1
 phase = float(pi)           # the controlled phase Φ of C-Φ
-n_random = 48               # random starts per batch
+n_random = 32               # random starts per batch
 success_tol = 1e-4          # a run counts as a hit (and satisfies the batch loop) below this infidelity
 target_hits = 1             # keep launching batches until this many runs reach φ < success_tol …
 max_runs = 5*n_random               # … or this many runs have been launched in total
-run_time_limit = 300.0      # abandon a single run after this many seconds
-stall_iters = 40            # abandon a single run after this many iterations without progress
-tstar_min = 5.0            # random starts draw their initial T in [tstar_min, tstar_max]
-tstar_max = 20.0
+run_time_limit = 50     # abandon a single run after this many seconds
+stall_iters = 200            # abandon a single run after this many iterations without progress
+tstar_min = 8.0            # random starts draw their initial T in [tstar_min, tstar_max]
+tstar_max = 13.0
 generator_fn = construct_HJB_generators
-save_results = true        # write the report, the control plot and the .jld2?
+save_results = false        # write the report, the control plot and the .jld2?
 
 res = run_ckphase(; phase, n_random, n_qubits, tstar_min, tstar_max, generator_fn, save_results,
                     success_tol, target_hits, max_runs, run_time_limit, stall_iters)

@@ -1,5 +1,9 @@
 using Optim
 using NLSolversBase: only_fg!
+using MultistartOptimization
+using Optimization, OptimizationMultistartOptimization, OptimizationOptimJL
+using SciMLBase: OptimizationSolution
+
 
 # T = tmin + (tmax - tmin) σ(τ) keeps tmin < T < tmax while the optimiser works unconstrained in τ
 # (tmin = solver.tstar_min, tmax = solver.tstar_max; tmin > 0 excludes the trivial T → 0, U = I minimum)
@@ -62,4 +66,49 @@ function run_nelder_mead(m0::Vector{Float64}, T0::Float64, algebra::Algebra, sol
     res = optimize(J, x0, NelderMead(), opts)
 
     return res
+end
+function run_bfgs_multistart(
+    algebra::Algebra,
+    solver::SolverParams,
+    ϕ::Float64;
+    n_starts    = 100,
+    time_weight = 1e-3,
+    nsteps      = 1000,
+    iterations  = 100,
+    g_tol       = 1e-6,
+    f_reltol    = 1e-8,
+)
+    d   = length(algebra.lie_basis)
+    cg! = make_optimisation_problem(algebra, solver, ϕ; time_weight, nsteps)
+
+    # F=true  → compute and return cost (G ignored if nothing)
+    # F=nothing → gradient only, return nothing
+    function f(x, p)
+        return cg!(true, nothing, x)   # value-only, matches run_nelder_mead idiom
+    end
+
+    function grad!(G, x, p)
+        cg!(nothing, G, x)             # gradient-only
+        return nothing
+    end
+
+    opt_f = OptimizationFunction(f; grad = grad!)
+
+    # m direction: bounds don't need to be tight (m/|m| is what matters)
+    # τ: use a wide range so TikTak covers nearly all of [tmin, tmax]
+    #   T_of_τ(±6) ≈ tmin/tmax to within 0.25%
+    lb = [fill(-1.0, d); -6.0]
+    ub = [fill( 1.0, d);  6.0]
+    x0 = zeros(d + 1)
+
+    prob = OptimizationProblem(opt_f, x0; lb, ub)
+
+    sol = solve(
+        prob,
+        MultistartOptimization.TikTak(n_starts),
+        OptimizationOptimJL.BFGS();
+        iterations, g_tol, f_reltol,
+    )
+
+    return sol
 end

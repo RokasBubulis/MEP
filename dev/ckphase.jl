@@ -208,15 +208,16 @@ function run_ckphase(; phase = float(π), n_random = 48, n_qubits = 4,
         end
     end
 
-    while length(polished) < max_runs && count(p -> p.φ < success_tol, polished) < target_hits
+    # n_random = 0 makes the batch loop a no-op (warm-start-only runs, as in the n = 4 sweep)
+    while n_random > 0 && length(polished) < max_runs && count(p -> p.φ < success_tol, polished) < target_hits
         n_done = length(polished)
         n_this = min(n_random, max_runs - n_done)
         println("batch of $n_this random starts  [$n_done done, " *
                 "$(count(p -> p.φ < success_tol, polished)) hit(s) of φ < $success_tol, target $target_hits]")
+        starts = [one_start() for _ in 1:n_this]     # drawn here, not inside @threads: per-seed reproducible
         batch = Vector{Any}(undef, n_this)
         Threads.@threads for j in 1:n_this
-            m0, T0 = one_start()
-            batch[j] = solve_start(m0, T0)
+            batch[j] = solve_start(starts[j]...)
         end
         for p in batch
             push!(polished, p)
@@ -262,8 +263,8 @@ function run_ckphase(; phase = float(π), n_random = 48, n_qubits = 4,
     n_stall   = count(p -> p.status == "stall", polished)
     n_time    = count(p -> p.status == "time", polished)
     logline("")
-    logline(@sprintf("# %d random starts (%d batches, stopped on %s): %d/%d = %.1f%% reached φ < %.0e; %d promoted, %d aborted on stall, %d on the %g s limit   [wall %.1f s, sum of runs %.1f s]",
-                     n_runs, cld(n_runs, n_random), n_success >= target_hits ? "the $(target_hits)-hit target" : "max_runs",
+    logline(@sprintf("# %d runs (%d batches, stopped on %s): %d/%d = %.1f%% reached φ < %.0e; %d promoted, %d aborted on stall, %d on the %g s limit   [wall %.1f s, sum of runs %.1f s]",
+                     n_runs, cld(n_runs, max(n_random, 1)), n_success >= target_hits ? "the $(target_hits)-hit target" : "max_runs",
                      n_success, n_runs, 100success, success_tol, n_promoted, n_stall, n_time, run_time_limit,
                      time() - t0, sum(p.wall for p in polished)))
     @printf("random starts: %d runs, %d/%d = %.1f%% reached φ < %.0e; %d promoted, %d stalled, %d timed out   [%.1f s]\n",
@@ -360,5 +361,5 @@ function run_ckphase(; phase = float(π), n_random = 48, n_qubits = 4,
     return (phase = phase, k = k, T = T_best, φ = φ_best, success = success, n_success = n_success,
             n_runs = n_runs, n_random = n_random, target_hits = target_hits, max_runs = max_runs,
             success_tol = success_tol, refine_tol = refine_tol,
-            m = m_best, t = t_α, α = α, polished = polished, plot = p)
+            m = m_best, t = t_α, α = α, polished = polished, plot = p, report = report_lines)
 end

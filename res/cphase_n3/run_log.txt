@@ -1,0 +1,1718 @@
+
+══ n_qubits = 3, Φ = 1pi ══
+Setup finished: k = 2, Φ = 1.0π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 1.0000π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 32, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 32, until 1 hit(s) of φ < 0.0001 or 160 runs
+# run   wall/s      T        infidelity   status  gate
+batch of 32 random starts  [0 done, 0 hit(s) of φ < 0.0001, target 1]
+   1      18.48    13.0000    2.059e-02  ok      
+   2       9.72     2.0000    2.500e-01  ok      
+   3      17.91    13.0000    5.372e-02  ok      
+   4       4.67     7.3429    1.755e-02  ok      
+   5      16.43     2.0000    2.500e-01  ok      
+   6       5.01     2.0002    2.500e-01  ok      
+   7      26.35    12.9996    4.684e-03  stall   
+   8       8.15     2.0000    2.500e-01  ok      
+   9      18.88    13.0000    2.435e-01  ok      
+  10       5.02     2.0000    2.481e-01  ok      
+  11      15.59     8.7151    1.404e-03  ok      
+  12       4.47     2.0045    2.500e-01  ok      
+  13      16.88    13.0000    3.063e-02  ok      
+  14       5.15     2.0011    2.500e-01  ok      
+  15      24.72    11.5131    8.828e-04  stall   
+  16       4.15     8.7261    1.393e-03  ok      
+  17      15.26    13.0000    4.100e-03  ok      
+  18       7.14     2.0000    2.500e-01  ok      
+  19      18.35    13.0000    2.383e-01  ok      
+  20       9.87    11.5520    7.835e-04  ok      
+  21      18.53     2.0000    2.500e-01  ok      
+  22      10.69    11.8149    7.558e-04  ok      
+  23      61.09     8.1131    2.501e-01  time    
+  24       7.86     8.9183    1.313e-03  stall   
+  25      18.03     8.3231    1.040e-02  ok      
+  26       4.38     8.2234    9.458e-03  ok      
+  27      16.91     8.3589    6.842e-03  ok      
+  28       5.17     7.9411    8.044e-03  ok      
+  29      21.39    11.6628    7.843e-04  ok      
+  30       4.39    13.0000    1.073e-02  ok      
+  31      26.14     2.0001    2.500e-01  ok      
+  32      10.80    13.0000    1.632e-02  stall   
+batch of 32 random starts  [32 done, 0 hit(s) of φ < 0.0001, target 1]
+  33      12.25     2.0004    2.500e-01  ok      
+  34       5.63     8.7263    1.393e-03  ok      
+  35      15.61     8.8314    1.326e-03  stall   
+  36       5.25     2.0000    2.500e-01  ok      
+  37       6.28    13.0000    2.510e-02  ok      
+  38       5.66     8.7245    1.392e-03  ok      
+  39       9.44     8.5558    1.285e-02  ok      
+  40       6.88     8.7263    1.393e-03  ok      
+  41      46.10    10.4356    1.182e-03  ok      
+  42       1.95    13.0000    6.902e-03  ok      
+  43      12.58     8.7241    1.394e-03  ok      
+  44       8.21     8.9714    1.311e-03  ok      
+  45       3.94    13.0000    8.365e-03  ok      
+  46      12.61    11.0477    1.918e-04  stall   
+  47       6.02    13.0000    2.307e-03  ok      
+  48       1.68     5.5591    2.449e-01  ok      
+  49       5.60     2.0000    2.499e-01  ok      
+  50       5.36    13.0000    2.075e-01  ok      
+  51       6.46     2.0000    2.500e-01  ok      
+  52      50.53    10.3059    2.502e-01  time    
+  53       9.40     2.0011    2.500e-01  ok      
+  54       4.61    13.0000    8.794e-03  ok      
+  55       7.22     7.9203    9.823e-03  ok      
+  56       8.51     8.7393    1.338e-02  ok      
+  57       4.24     2.0000    2.500e-01  ok      
+  58       3.48    13.0000    5.919e-03  ok      
+  59       5.35    13.0000    2.290e-01  ok      
+  60       6.00    13.0000    1.514e-02  ok      
+  61       7.11     8.7257    1.393e-03  ok      
+  62       4.38     8.7247    1.393e-03  ok      
+  63       4.69    13.0000    6.993e-03  ok      
+  64      13.85     9.0178    1.319e-03  stall   
+batch of 32 random starts  [64 done, 0 hit(s) of φ < 0.0001, target 1]
+  65       5.03     7.8344    1.198e-02  ok      
+  66      10.37     8.7264    1.393e-03  ok      
+  67       6.99     2.0001    2.500e-01  ok      
+  68      10.99     2.0001    2.500e-01  ok      
+  69       8.15     8.7262    1.393e-03  ok      
+  70      11.51    11.2001    5.448e-04  stall   
+  71       7.50    12.3011    5.323e-02  ok      
+  72      12.11    11.1955    1.288e-03  stall   
+  73       4.18     2.0000    2.500e-01  ok      
+  74       9.99     8.7785    1.351e-03  ok      
+  75       6.20    13.0000    6.532e-02  ok      
+  76       3.35    13.0000    7.163e-03  ok      
+  77       9.87     8.7247    1.392e-03  ok      
+  78       7.07    13.0000    3.272e-02  ok      
+  79      14.80     2.0000    2.500e-01  ok      
+  80      51.59     6.6368    3.175e-02  time    
+  81       7.62     8.7264    1.393e-03  ok      
+  82       6.96     2.0000    2.502e-01  ok      
+  83      14.28    11.5718    7.949e-04  ok      
+  84       4.60     8.7517    1.370e-03  ok      
+  85       8.53     8.7261    1.393e-03  ok      
+  86       5.20     8.7246    1.393e-03  ok      
+  87       5.31    13.0000    1.529e-01  ok      
+  88       6.96     2.0000    2.500e-01  ok      
+  89      10.06    13.0000    1.602e-03  ok      
+  90       6.37     2.0011    2.500e-01  ok      
+  91      13.69     8.7261    1.393e-03  ok      
+  92       5.54    12.5700    1.422e-03  ok      
+  93       6.70     8.7258    1.392e-03  ok      
+  94       8.95     7.7697    1.235e-02  ok      
+  95       4.11    13.0000    5.057e-03  ok      
+  96      10.79     2.0014    2.500e-01  ok      
+batch of 32 random starts  [96 done, 0 hit(s) of φ < 0.0001, target 1]
+  97      15.10     8.7252    1.393e-03  ok      
+  98       6.20     8.7260    1.393e-03  ok      
+  99      16.24     8.8910    1.291e-02  stall   
+ 100       2.97     7.4140    1.549e-02  ok      
+ 101       9.07     8.7261    1.392e-03  ok      
+ 102       6.38     2.0000    2.500e-01  ok      
+ 103      11.61     8.7259    1.393e-03  ok      
+ 104       6.42     2.0000    2.500e-01  ok      
+ 105      11.32     8.7258    1.393e-03  ok      
+ 106       4.55    13.0000    1.928e-01  ok      
+ 107      14.24    10.2541    3.248e-03  ok      
+ 108       6.88     2.0000    2.501e-01  ok      
+ 109      17.52     8.1586    1.108e-02  stall   
+ 110       2.47    13.0000    6.706e-03  ok      
+ 111      11.69     8.7740    1.354e-03  ok      
+ 112       9.40     2.0000    2.500e-01  ok      
+ 113       4.31    13.0000    1.460e-01  ok      
+ 114       7.52     8.7257    1.393e-03  ok      
+ 115      14.30    10.7870    8.658e-05  stall   yes
+ 116       7.18     9.7950    6.945e-03  ok      
+ 117       7.15     8.4051    4.384e-03  ok      
+ 118       7.70     2.0000    2.500e-01  ok      
+ 119      18.83    10.7976    9.720e-04  stall   
+ 120       2.75    13.0000    1.743e-02  ok      
+ 121      50.40     9.1864    2.501e-01  time    
+ 122       3.25    13.0000    2.296e-01  ok      
+ 123       8.67     2.0000    2.500e-01  ok      
+ 124       6.82     7.0356    1.963e-02  ok      
+ 125       3.95    13.0000    3.122e-03  ok      
+ 126      14.30    10.9792    1.590e-03  stall   
+ 127       3.91    13.0000    7.524e-03  ok      
+ 128       7.71    13.0000    2.759e-03  ok      
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   7      42.08    13.0000    4.684e-03    3.615e-03  stall 
+  11      31.29     9.0653    1.404e-03    1.264e-03  ok    
+  15      38.34    11.9128    8.828e-04    7.025e-04  ok    
+  16      13.78     9.0653    1.393e-03    1.264e-03  ok    
+  17      15.47    13.0000    4.100e-03    4.100e-03  iters 
+  20      16.95    11.9128    7.835e-04    7.025e-04  ok    
+  22      13.62    11.9127    7.558e-04    7.025e-04  ok    
+  24      15.23     9.0653    1.313e-03    1.264e-03  ok    
+  26      18.53     9.0653    9.458e-03    1.264e-03  ok    
+  27      29.12     9.0653    6.842e-03    1.264e-03  ok    
+  28      15.77     9.0653    8.044e-03    1.264e-03  ok    
+  29      24.44    11.9127    7.843e-04    7.025e-04  ok    
+  34      21.39     9.0653    1.393e-03    1.264e-03  ok    
+  35      27.53     9.0653    1.326e-03    1.264e-03  ok    
+  38      17.04     9.0653    1.392e-03    1.264e-03  ok    
+  40      14.47     9.0653    1.393e-03    1.264e-03  ok    
+  41      84.25    10.5095    1.182e-03    1.090e-03  ok    
+  42       2.05    13.0000    6.902e-03    6.902e-03  iters 
+  43      20.26     9.0653    1.394e-03    1.264e-03  ok    
+  44       9.49     9.0633    1.311e-03    1.264e-03  ok    
+  45       4.02    13.0000    8.365e-03    8.365e-03  iters 
+  46      18.95    11.2713    1.918e-04    1.657e-12  ok    
+  47       6.13    13.0000    2.307e-03    2.307e-03  iters 
+  54       4.82    13.0000    8.794e-03    8.794e-03  iters 
+  55      19.13     9.0653    9.823e-03    1.264e-03  ok    
+  58       3.72    13.0000    5.919e-03    5.919e-03  iters 
+  61      21.36     9.0653    1.393e-03    1.264e-03  ok    
+  62      18.24     9.0653    1.393e-03    1.264e-03  ok    
+  63       4.82    13.0000    6.993e-03    6.993e-03  iters 
+  64      19.84     9.0653    1.319e-03    1.264e-03  ok    
+  66      24.02     9.0653    1.393e-03    1.264e-03  ok    
+  69      20.06     9.0653    1.393e-03    1.264e-03  ok    
+  70      13.47    11.4668    5.448e-04   -2.887e-14  ok    
+  72      14.51    11.4625    1.288e-03   -2.540e-13  ok    
+  74      24.15     9.0652    1.351e-03    1.264e-03  ok    
+  76       3.53    13.0000    7.163e-03    7.163e-03  iters 
+  77      24.55     9.0652    1.392e-03    1.264e-03  ok    
+  81      21.94     9.0653    1.393e-03    1.264e-03  ok    
+  83      24.60    11.9127    7.949e-04    7.025e-04  ok    
+  84      15.53     9.0653    1.370e-03    1.264e-03  ok    
+  85      16.20     9.0653    1.393e-03    1.264e-03  ok    
+  86      13.26     9.0653    1.393e-03    1.264e-03  ok    
+  89      10.73    13.0000    1.602e-03    1.602e-03  iters 
+  91      28.93     9.0653    1.393e-03    1.264e-03  ok    
+  92       9.03    11.9127    1.422e-03    7.025e-04  ok    
+  93      20.01     9.0653    1.392e-03    1.264e-03  ok    
+  95       4.23    13.0000    5.057e-03    5.057e-03  iters 
+  97      30.38     9.0653    1.393e-03    1.264e-03  ok    
+  98      19.11     9.0653    1.393e-03    1.264e-03  ok    
+ 101      17.94     9.0653    1.392e-03    1.264e-03  ok    
+ 103      20.51     9.0653    1.393e-03    1.264e-03  ok    
+ 105      27.65     9.0653    1.393e-03    1.264e-03  ok    
+ 107      17.76    11.4711    3.248e-03    5.477e-12  ok    
+ 110       2.61    13.0000    6.706e-03    6.706e-03  iters 
+ 111      24.20     9.0653    1.354e-03    1.264e-03  ok    
+ 114      21.47     9.0653    1.393e-03    1.264e-03  ok    
+ 115      36.10    10.9629    8.658e-05   -5.513e-12  ok    
+ 116      19.79    11.6219    6.945e-03   -5.562e-13  ok    
+ 117       9.62     9.0721    4.384e-03    1.264e-03  ok    
+ 119      24.05    11.9128    9.720e-04    7.025e-04  ok    
+ 125       4.16    13.0000    3.122e-03    3.122e-03  iters 
+ 126      38.47    11.4632    1.590e-03    1.646e-12  ok    
+ 127       4.08    13.0000    7.524e-03    7.524e-03  iters 
+ 128       7.88    13.0000    2.759e-03    2.759e-03  iters 
+
+# 128 runs (4 batches, stopped on the 1-hit target): 7/128 = 5.5% reached φ < 1e-04; 64 promoted, 4 aborted on stall, 4 on the 50 s limit   [wall 303.6 s, sum of runs 1952.2 s]
+random starts: 128 runs, 7/128 = 5.5% reached φ < 1e-04; 64 promoted, 4 stalled, 4 timed out   [303.9 s]
+
+# ── 2. descent: lower T from the 4 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+  10.9629    10.9611    9.914e-09  ok      yes
+  from gate at T = 10.9629 → T* = 10.9611, φ = 9.91e-09
+  11.2713    10.9628    4.312e-10  ok      yes
+  from gate at T = 11.2713 → T* = 10.9628, φ = 4.31e-10
+  11.6219    10.9633    3.310e-10  ok      yes
+  from gate at T = 11.6219 → T* = 10.9633, φ = 3.31e-10
+  11.4625    10.9610    9.603e-09  ok      yes
+  from gate at T = 11.4625 → T* = 10.9610, φ = 9.60e-09
+# descent wall 54.4 s
+
+# ── 3. result
+k = 2, Φ = 1.0000π:  T* = 10.9610   infidelity = 9.60e-09   threshold 1e-08: met
+# success chance of the random starts: 7/128 = 5.5% (φ < 1e-04, T window [2, 13])
+# 1098 α samples on [0, 10.9610], α(0) = -1.832211, α(T) - α(0) = -2.135927
+────────────────────────────────────────
+k = 2, Φ = 1.0000π:  T* = 10.9610   infidelity = 9.60e-09   success chance = 5.5% (7/128, φ < 1e-04)
+[n=3] Φ = 1pi  T* = 10.9610  φ = 9.60e-09  gate = true  source = cold  cold hits 7/128  (anchor: cold search)
+
+══ n_qubits = 3, Φ = 0.975pi ══
+Setup finished: k = 2, Φ = 0.975π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.9750π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       1.05    10.7863    8.492e-05  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1       1.89    10.9615    8.492e-05    1.965e-12  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 2.0 s, sum of runs 1.9 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [2.0 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+  10.9615    10.9596    5.976e-09  ok      yes
+  from gate at T = 10.9615 → T* = 10.9596, φ = 5.98e-09
+# descent wall 13.7 s
+
+# ── 3. result
+k = 2, Φ = 0.9750π:  T* = 10.9596   infidelity = 5.98e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 1097 α samples on [0, 10.9596], α(0) = -1.838242, α(T) - α(0) = -2.269254
+────────────────────────────────────────
+k = 2, Φ = 0.9750π:  T* = 10.9596   infidelity = 5.98e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.975pi  T* = 10.9596  φ = 5.98e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.95pi ══
+Setup finished: k = 2, Φ = 0.95π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.9500π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       1.04    10.7914    7.651e-05  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1      11.07    10.9574    7.651e-05    9.686e-13  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 11.1 s, sum of runs 11.1 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [11.1 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+  10.9574    10.9556    9.898e-09  ok      yes
+  from gate at T = 10.9574 → T* = 10.9556, φ = 9.90e-09
+# descent wall 12.3 s
+
+# ── 3. result
+k = 2, Φ = 0.9500π:  T* = 10.9556   infidelity = 9.90e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 1097 α samples on [0, 10.9556], α(0) = 17.043214, α(T) - α(0) = -2.453988
+────────────────────────────────────────
+k = 2, Φ = 0.9500π:  T* = 10.9556   infidelity = 9.90e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.95pi  T* = 10.9556  φ = 9.90e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.925pi ══
+Setup finished: k = 2, Φ = 0.925π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.9250π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       1.11    10.7937    6.891e-05  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1       2.06    10.9511    6.891e-05    1.600e-12  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 2.1 s, sum of runs 2.1 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [2.1 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+  10.9511    10.9492    6.944e-09  ok      yes
+  from gate at T = 10.9511 → T* = 10.9492, φ = 6.94e-09
+# descent wall 13.4 s
+
+# ── 3. result
+k = 2, Φ = 0.9250π:  T* = 10.9492   infidelity = 6.94e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 1096 α samples on [0, 10.9492], α(0) = 29.563237, α(T) - α(0) = -2.535080
+────────────────────────────────────────
+k = 2, Φ = 0.9250π:  T* = 10.9492   infidelity = 6.94e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.925pi  T* = 10.9492  φ = 6.94e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.9pi ══
+Setup finished: k = 2, Φ = 0.9π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.9000π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       1.09    10.7930    6.203e-05  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1       1.90    10.9425    6.203e-05   -9.681e-14  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 1.9 s, sum of runs 1.9 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [1.9 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+  10.9425    10.9407    9.808e-09  ok      yes
+  from gate at T = 10.9425 → T* = 10.9407, φ = 9.81e-09
+# descent wall 12.8 s
+
+# ── 3. result
+k = 2, Φ = 0.9000π:  T* = 10.9407   infidelity = 9.81e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 1096 α samples on [0, 10.9407], α(0) = -1.824754, α(T) - α(0) = -2.715609
+────────────────────────────────────────
+k = 2, Φ = 0.9000π:  T* = 10.9407   infidelity = 9.81e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.9pi  T* = 10.9407  φ = 9.81e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.875pi ══
+Setup finished: k = 2, Φ = 0.875π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.8750π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       1.06    10.7896    5.580e-05  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1       6.33    10.9316    5.580e-05   -2.457e-12  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 6.3 s, sum of runs 6.3 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [6.3 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+  10.9316    10.9298    9.793e-09  ok      yes
+  from gate at T = 10.9316 → T* = 10.9298, φ = 9.79e-09
+# descent wall 16.1 s
+
+# ── 3. result
+k = 2, Φ = 0.8750π:  T* = 10.9298   infidelity = 9.79e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 1094 α samples on [0, 10.9298], α(0) = 23.299067, α(T) - α(0) = -2.848361
+────────────────────────────────────────
+k = 2, Φ = 0.8750π:  T* = 10.9298   infidelity = 9.79e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.875pi  T* = 10.9298  φ = 9.79e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.85pi ══
+Setup finished: k = 2, Φ = 0.85π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.8500π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       1.06    10.7834    5.015e-05  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1       1.82    10.9184    5.015e-05   -8.311e-13  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 1.8 s, sum of runs 1.8 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [1.8 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+  10.9184    10.9166    9.709e-09  ok      yes
+  from gate at T = 10.9184 → T* = 10.9166, φ = 9.71e-09
+# descent wall 16.8 s
+
+# ── 3. result
+k = 2, Φ = 0.8500π:  T* = 10.9166   infidelity = 9.71e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 1093 α samples on [0, 10.9166], α(0) = 4.440679, α(T) - α(0) = -2.982384
+────────────────────────────────────────
+k = 2, Φ = 0.8500π:  T* = 10.9166   infidelity = 9.71e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.85pi  T* = 10.9166  φ = 9.71e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.825pi ══
+Setup finished: k = 2, Φ = 0.825π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.8250π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       1.03    10.7744    4.502e-05  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1       3.44    10.9029    4.502e-05    3.238e-12  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 3.4 s, sum of runs 3.4 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [3.4 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+  10.9029    10.9011    9.620e-09  ok      yes
+  from gate at T = 10.9029 → T* = 10.9011, φ = 9.62e-09
+# descent wall 12.0 s
+
+# ── 3. result
+k = 2, Φ = 0.8250π:  T* = 10.9011   infidelity = 9.62e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 1092 α samples on [0, 10.9011], α(0) = 16.998222, α(T) - α(0) = -3.117705
+────────────────────────────────────────
+k = 2, Φ = 0.8250π:  T* = 10.9011   infidelity = 9.62e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.825pi  T* = 10.9011  φ = 9.62e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.8pi ══
+Setup finished: k = 2, Φ = 0.8π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.8000π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       1.02    10.7626    4.037e-05  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1       1.74    10.8849    4.037e-05    9.613e-13  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 1.7 s, sum of runs 1.7 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [1.7 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+  10.8849    10.8831    9.521e-09  ok      yes
+  from gate at T = 10.8849 → T* = 10.8831, φ = 9.52e-09
+# descent wall 11.2 s
+
+# ── 3. result
+k = 2, Φ = 0.8000π:  T* = 10.8831   infidelity = 9.52e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 1090 α samples on [0, 10.8831], α(0) = 10.705959, α(T) - α(0) = -3.254370
+────────────────────────────────────────
+k = 2, Φ = 0.8000π:  T* = 10.8831   infidelity = 9.52e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.8pi  T* = 10.8831  φ = 9.52e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.775pi ══
+Setup finished: k = 2, Φ = 0.775π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.7750π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       1.07    10.7479    3.616e-05  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1      19.47    10.8644    3.616e-05    2.703e-12  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 19.5 s, sum of runs 19.5 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [19.5 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+  10.8644    10.8626    9.883e-09  ok      yes
+  from gate at T = 10.8644 → T* = 10.8626, φ = 9.88e-09
+# descent wall 15.2 s
+
+# ── 3. result
+k = 2, Φ = 0.7750π:  T* = 10.8626   infidelity = 9.88e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 1088 α samples on [0, 10.8626], α(0) = 10.697045, α(T) - α(0) = -3.392192
+────────────────────────────────────────
+k = 2, Φ = 0.7750π:  T* = 10.8626   infidelity = 9.88e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.775pi  T* = 10.8626  φ = 9.88e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.75pi ══
+Setup finished: k = 2, Φ = 0.75π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.7500π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       0.76    10.7303    3.242e-05  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1       1.21    10.8417    3.242e-05    1.340e-10  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 1.2 s, sum of runs 1.2 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [1.2 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+  10.8417    10.8398    9.658e-09  ok      yes
+  from gate at T = 10.8417 → T* = 10.8398, φ = 9.66e-09
+# descent wall 11.7 s
+
+# ── 3. result
+k = 2, Φ = 0.7500π:  T* = 10.8398   infidelity = 9.66e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 1086 α samples on [0, 10.8398], α(0) = 4.417571, α(T) - α(0) = -3.548076
+────────────────────────────────────────
+k = 2, Φ = 0.7500π:  T* = 10.8398   infidelity = 9.66e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.75pi  T* = 10.8398  φ = 9.66e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.725pi ══
+Setup finished: k = 2, Φ = 0.725π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.7250π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       1.07    10.7099    2.885e-05  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1       1.79    10.8158    2.885e-05    1.974e-12  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 1.8 s, sum of runs 1.8 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [1.8 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+  10.8158    10.8140    9.567e-09  ok      yes
+  from gate at T = 10.8158 → T* = 10.8140, φ = 9.57e-09
+# descent wall 45.1 s
+
+# ── 3. result
+k = 2, Φ = 0.7250π:  T* = 10.8140   infidelity = 9.57e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 1083 α samples on [0, 10.8140], α(0) = -1.887524, α(T) - α(0) = -3.671717
+────────────────────────────────────────
+k = 2, Φ = 0.7250π:  T* = 10.8140   infidelity = 9.57e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.725pi  T* = 10.8140  φ = 9.57e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.7pi ══
+Setup finished: k = 2, Φ = 0.7π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.7000π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       1.04    10.6865    2.570e-05  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1       1.75    10.7875    2.570e-05   -1.383e-13  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 1.8 s, sum of runs 1.8 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [1.8 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+  10.7875    10.7854    9.963e-09  ok      yes
+  from gate at T = 10.7875 → T* = 10.7854, φ = 9.96e-09
+# descent wall 21.1 s
+
+# ── 3. result
+k = 2, Φ = 0.7000π:  T* = 10.7854   infidelity = 9.96e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 1080 α samples on [0, 10.7854], α(0) = -1.918916, α(T) - α(0) = -3.785116
+────────────────────────────────────────
+k = 2, Φ = 0.7000π:  T* = 10.7854   infidelity = 9.96e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.7pi  T* = 10.7854  φ = 9.96e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.675pi ══
+Setup finished: k = 2, Φ = 0.675π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.6750π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       0.71    10.6601    2.278e-05  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1       1.13    10.7562    2.278e-05    8.819e-11  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 1.1 s, sum of runs 1.1 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [1.1 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+  10.7562    10.7543    9.646e-09  ok      yes
+  from gate at T = 10.7562 → T* = 10.7543, φ = 9.65e-09
+# descent wall 10.5 s
+
+# ── 3. result
+k = 2, Φ = 0.6750π:  T* = 10.7543   infidelity = 9.65e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 1077 α samples on [0, 10.7543], α(0) = -1.914599, α(T) - α(0) = -3.945452
+────────────────────────────────────────
+k = 2, Φ = 0.6750π:  T* = 10.7543   infidelity = 9.65e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.675pi  T* = 10.7543  φ = 9.65e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.65pi ══
+Setup finished: k = 2, Φ = 0.65π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.6500π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       0.70    10.6302    2.026e-05  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1       4.32    10.7223    2.026e-05   -1.055e-12  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 4.3 s, sum of runs 4.3 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [4.3 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+  10.7223    10.7202    9.705e-09  ok      yes
+  from gate at T = 10.7223 → T* = 10.7202, φ = 9.70e-09
+# descent wall 17.1 s
+
+# ── 3. result
+k = 2, Φ = 0.6500π:  T* = 10.7202   infidelity = 9.70e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 1074 α samples on [0, 10.7202], α(0) = -1.934781, α(T) - α(0) = -4.075998
+────────────────────────────────────────
+k = 2, Φ = 0.6500π:  T* = 10.7202   infidelity = 9.70e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.65pi  T* = 10.7202  φ = 9.70e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.625pi ══
+Setup finished: k = 2, Φ = 0.625π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.6250π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       0.75    10.5973    1.786e-05  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1       1.18    10.6850    1.786e-05    8.194e-11  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 1.2 s, sum of runs 1.2 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [1.2 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+  10.6850    10.6831    9.663e-09  ok      yes
+  from gate at T = 10.6850 → T* = 10.6831, φ = 9.66e-09
+# descent wall 8.7 s
+
+# ── 3. result
+k = 2, Φ = 0.6250π:  T* = 10.6831   infidelity = 9.66e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 1070 α samples on [0, 10.6831], α(0) = -1.931335, α(T) - α(0) = -4.238861
+────────────────────────────────────────
+k = 2, Φ = 0.6250π:  T* = 10.6831   infidelity = 9.66e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.625pi  T* = 10.6831  φ = 9.66e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.6pi ══
+Setup finished: k = 2, Φ = 0.6π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.6000π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       0.75    10.5608    1.579e-05  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1       1.17    10.6448    1.579e-05    2.594e-10  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 1.2 s, sum of runs 1.2 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [1.2 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+  10.6448    10.6426    9.619e-09  ok      yes
+  from gate at T = 10.6448 → T* = 10.6426, φ = 9.62e-09
+# descent wall 13.7 s
+
+# ── 3. result
+k = 2, Φ = 0.6000π:  T* = 10.6426   infidelity = 9.62e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 1066 α samples on [0, 10.6426], α(0) = -1.950985, α(T) - α(0) = -4.372128
+────────────────────────────────────────
+k = 2, Φ = 0.6000π:  T* = 10.6426   infidelity = 9.62e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.6pi  T* = 10.6426  φ = 9.62e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.575pi ══
+Setup finished: k = 2, Φ = 0.575π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.5750π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       0.80    10.5209    1.383e-05  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1       1.23    10.6009    1.383e-05    1.471e-11  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 1.2 s, sum of runs 1.2 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [1.2 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+  10.6009    10.5989    9.825e-09  ok      yes
+  from gate at T = 10.6009 → T* = 10.5989, φ = 9.82e-09
+# descent wall 9.4 s
+
+# ── 3. result
+k = 2, Φ = 0.5750π:  T* = 10.5989   infidelity = 9.82e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 1061 α samples on [0, 10.5989], α(0) = -1.947124, α(T) - α(0) = -4.537533
+────────────────────────────────────────
+k = 2, Φ = 0.5750π:  T* = 10.5989   infidelity = 9.82e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.575pi  T* = 10.5989  φ = 9.82e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.55pi ══
+Setup finished: k = 2, Φ = 0.55π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.5500π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       0.77    10.4771    1.213e-05  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1       2.53    10.5537    1.213e-05    7.995e-12  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 2.5 s, sum of runs 2.5 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [2.5 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+  10.5537    10.5516    9.866e-09  ok      yes
+  from gate at T = 10.5537 → T* = 10.5516, φ = 9.87e-09
+# descent wall 11.9 s
+
+# ── 3. result
+k = 2, Φ = 0.5500π:  T* = 10.5516   infidelity = 9.87e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 1057 α samples on [0, 10.5516], α(0) = -1.943860, α(T) - α(0) = -4.704433
+────────────────────────────────────────
+k = 2, Φ = 0.5500π:  T* = 10.5516   infidelity = 9.87e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.55pi  T* = 10.5516  φ = 9.87e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.525pi ══
+Setup finished: k = 2, Φ = 0.525π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.5250π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       1.04    10.4295    1.055e-05  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1       1.73    10.5025    1.055e-05    1.144e-12  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 1.7 s, sum of runs 1.7 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [1.7 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+  10.5025    10.5004    9.888e-09  ok      yes
+  from gate at T = 10.5025 → T* = 10.5004, φ = 9.89e-09
+# descent wall 17.7 s
+
+# ── 3. result
+k = 2, Φ = 0.5250π:  T* = 10.5004   infidelity = 9.89e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 1053 α samples on [0, 10.5004], α(0) = -1.960014, α(T) - α(0) = -4.847168
+────────────────────────────────────────
+k = 2, Φ = 0.5250π:  T* = 10.5004   infidelity = 9.89e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.525pi  T* = 10.5004  φ = 9.89e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.5pi ══
+Setup finished: k = 2, Φ = 0.5π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.5000π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       0.67    10.3776    9.165e-06  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1       1.11    10.4475    9.165e-06    1.248e-11  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 1.1 s, sum of runs 1.1 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [1.1 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+  10.4475    10.4453    9.841e-09  ok      yes
+  from gate at T = 10.4475 → T* = 10.4453, φ = 9.84e-09
+# descent wall 9.2 s
+
+# ── 3. result
+k = 2, Φ = 0.5000π:  T* = 10.4453   infidelity = 9.84e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 1046 α samples on [0, 10.4453], α(0) = -1.958190, α(T) - α(0) = -5.016971
+────────────────────────────────────────
+k = 2, Φ = 0.5000π:  T* = 10.4453   infidelity = 9.84e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.5pi  T* = 10.4453  φ = 9.84e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.475pi ══
+Setup finished: k = 2, Φ = 0.475π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.4750π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       1.02    10.3213    7.880e-06  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1       1.44    10.3879    7.880e-06    1.127e-11  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 1.4 s, sum of runs 1.4 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [1.4 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+  10.3879    10.3856    9.775e-09  ok      yes
+  from gate at T = 10.3879 → T* = 10.3856, φ = 9.78e-09
+# descent wall 7.6 s
+
+# ── 3. result
+k = 2, Φ = 0.4750π:  T* = 10.3856   infidelity = 9.78e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 1040 α samples on [0, 10.3856], α(0) = -1.980442, α(T) - α(0) = -5.157455
+────────────────────────────────────────
+k = 2, Φ = 0.4750π:  T* = 10.3856   infidelity = 9.78e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.475pi  T* = 10.3856  φ = 9.78e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.45pi ══
+Setup finished: k = 2, Φ = 0.45π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.4500π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       0.68    10.2602    6.768e-06  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1       4.22    10.3238    6.768e-06    1.363e-11  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 4.2 s, sum of runs 4.2 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [4.2 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+  10.3238    10.3215    9.607e-09  ok      yes
+  from gate at T = 10.3238 → T* = 10.3215, φ = 9.61e-09
+# descent wall 9.1 s
+
+# ── 3. result
+k = 2, Φ = 0.4500π:  T* = 10.3215   infidelity = 9.61e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 1034 α samples on [0, 10.3215], α(0) = -1.978537, α(T) - α(0) = -5.330963
+────────────────────────────────────────
+k = 2, Φ = 0.4500π:  T* = 10.3215   infidelity = 9.61e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.45pi  T* = 10.3215  φ = 9.61e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.425pi ══
+Setup finished: k = 2, Φ = 0.425π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.4250π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       1.03    10.1940    5.744e-06  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1       1.42    10.2545    5.744e-06    2.060e-12  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 1.4 s, sum of runs 1.4 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [1.4 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+  10.2545    10.2521    9.803e-09  ok      yes
+  from gate at T = 10.2545 → T* = 10.2521, φ = 9.80e-09
+# descent wall 9.4 s
+
+# ── 3. result
+k = 2, Φ = 0.4250π:  T* = 10.2521   infidelity = 9.80e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 1027 α samples on [0, 10.2521], α(0) = -2.000546, α(T) - α(0) = -5.475469
+────────────────────────────────────────
+k = 2, Φ = 0.4250π:  T* = 10.2521   infidelity = 9.80e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.425pi  T* = 10.2521  φ = 9.80e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.4pi ══
+Setup finished: k = 2, Φ = 0.4π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.4000π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       0.75    10.1221    4.862e-06  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1       1.17    10.1798    4.862e-06    1.017e-11  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 1.2 s, sum of runs 1.2 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [1.2 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+  10.1798    10.1773    9.869e-09  ok      yes
+  from gate at T = 10.1798 → T* = 10.1773, φ = 9.87e-09
+# descent wall 10.5 s
+
+# ── 3. result
+k = 2, Φ = 0.4000π:  T* = 10.1773   infidelity = 9.87e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 1019 α samples on [0, 10.1773], α(0) = -1.998652, α(T) - α(0) = -5.653318
+────────────────────────────────────────
+k = 2, Φ = 0.4000π:  T* = 10.1773   infidelity = 9.87e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.4pi  T* = 10.1773  φ = 9.87e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.375pi ══
+Setup finished: k = 2, Φ = 0.375π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.3750π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       1.04    10.0441    4.058e-06  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1       1.46    10.0989    4.058e-06    2.225e-10  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 1.5 s, sum of runs 1.5 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [1.5 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+  10.0989    10.0963    9.738e-09  ok      yes
+  from gate at T = 10.0989 → T* = 10.0963, φ = 9.74e-09
+# descent wall 10.3 s
+
+# ── 3. result
+k = 2, Φ = 0.3750π:  T* = 10.0963   infidelity = 9.74e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 1011 α samples on [0, 10.0963], α(0) = -2.023030, α(T) - α(0) = -5.802858
+────────────────────────────────────────
+k = 2, Φ = 0.3750π:  T* = 10.0963   infidelity = 9.74e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.375pi  T* = 10.0963  φ = 9.74e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.35pi ══
+Setup finished: k = 2, Φ = 0.35π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.3500π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       0.70     9.9593    3.369e-06  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1       1.13    10.0114    3.369e-06    7.903e-11  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 1.1 s, sum of runs 1.1 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [1.1 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+  10.0114    10.0087    9.829e-09  ok      yes
+  from gate at T = 10.0114 → T* = 10.0087, φ = 9.83e-09
+# descent wall 10.0 s
+
+# ── 3. result
+k = 2, Φ = 0.3500π:  T* = 10.0087   infidelity = 9.83e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 1002 α samples on [0, 10.0087], α(0) = -2.021158, α(T) - α(0) = -5.985663
+────────────────────────────────────────
+k = 2, Φ = 0.3500π:  T* = 10.0087   infidelity = 9.83e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.35pi  T* = 10.0087  φ = 9.83e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.325pi ══
+Setup finished: k = 2, Φ = 0.325π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.3250π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       0.71     9.8670    2.761e-06  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1       1.11     9.9165    2.761e-06    1.019e-10  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 1.1 s, sum of runs 1.1 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [1.1 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+   9.9165     9.9137    9.810e-09  ok      yes
+  from gate at T = 9.9165 → T* = 9.9137, φ = 9.81e-09
+# descent wall 13.0 s
+
+# ── 3. result
+k = 2, Φ = 0.3250π:  T* = 9.9137   infidelity = 9.81e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 993 α samples on [0, 9.9137], α(0) = -2.018372, α(T) - α(0) = -6.171480
+────────────────────────────────────────
+k = 2, Φ = 0.3250π:  T* = 9.9137   infidelity = 9.81e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.325pi  T* = 9.9137  φ = 9.81e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.3pi ══
+Setup finished: k = 2, Φ = 0.3π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.3000π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       1.37     9.7659    2.219e-06  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1       1.76     9.8126    2.219e-06    3.582e-10  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 1.8 s, sum of runs 1.8 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [1.8 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+   9.8126     9.8097    9.848e-09  ok      yes
+  from gate at T = 9.8126 → T* = 9.8097, φ = 9.85e-09
+# descent wall 8.9 s
+
+# ── 3. result
+k = 2, Φ = 0.3000π:  T* = 9.8097   infidelity = 9.85e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 982 α samples on [0, 9.8097], α(0) = -2.052789, α(T) - α(0) = -6.313984
+────────────────────────────────────────
+k = 2, Φ = 0.3000π:  T* = 9.8097   infidelity = 9.85e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.3pi  T* = 9.8097  φ = 9.85e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.275pi ══
+Setup finished: k = 2, Φ = 0.275π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.2750π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       0.75     9.6552    1.765e-06  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1       4.16     9.6994    1.765e-06    7.686e-11  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 4.2 s, sum of runs 4.2 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [4.2 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+   9.6994     9.6962    9.928e-09  ok      yes
+  from gate at T = 9.6994 → T* = 9.6962, φ = 9.93e-09
+# descent wall 14.5 s
+
+# ── 3. result
+k = 2, Φ = 0.2750π:  T* = 9.6962   infidelity = 9.93e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 971 α samples on [0, 9.6962], α(0) = -2.052598, α(T) - α(0) = -6.506096
+────────────────────────────────────────
+k = 2, Φ = 0.2750π:  T* = 9.6962   infidelity = 9.93e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.275pi  T* = 9.6962  φ = 9.93e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.25pi ══
+Setup finished: k = 2, Φ = 0.25π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.2500π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       1.23     9.5332    1.373e-06  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1       3.48     9.5747    1.373e-06   -2.094e-12  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 3.5 s, sum of runs 3.5 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [3.5 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+   9.5747     9.5713    9.877e-09  ok      yes
+  from gate at T = 9.5747 → T* = 9.5713, φ = 9.88e-09
+# descent wall 9.7 s
+
+# ── 3. result
+k = 2, Φ = 0.2500π:  T* = 9.5713   infidelity = 9.88e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 959 α samples on [0, 9.5713], α(0) = -2.071492, α(T) - α(0) = -6.676207
+────────────────────────────────────────
+k = 2, Φ = 0.2500π:  T* = 9.5713   infidelity = 9.88e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.25pi  T* = 9.5713  φ = 9.88e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.225pi ══
+Setup finished: k = 2, Φ = 0.225π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.2250π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       0.74     9.3978    1.044e-06  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1       1.41     9.4368    1.044e-06   -7.496e-13  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 1.4 s, sum of runs 1.4 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [1.4 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+   9.4368     9.4332    9.796e-09  ok      yes
+  from gate at T = 9.4368 → T* = 9.4332, φ = 9.80e-09
+# descent wall 98.9 s
+
+# ── 3. result
+k = 2, Φ = 0.2250π:  T* = 9.4332   infidelity = 9.80e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 945 α samples on [0, 9.4332], α(0) = -2.070702, α(T) - α(0) = -6.877316
+────────────────────────────────────────
+k = 2, Φ = 0.2250π:  T* = 9.4332   infidelity = 9.80e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.225pi  T* = 9.4332  φ = 9.80e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.2pi ══
+Setup finished: k = 2, Φ = 0.2π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.2000π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       0.71     9.2465    7.712e-07  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1       1.10     9.2830    7.712e-07    5.576e-10  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 1.1 s, sum of runs 1.1 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [1.1 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+   9.2830     9.2790    9.938e-09  ok      yes
+  from gate at T = 9.2830 → T* = 9.2790, φ = 9.94e-09
+# descent wall 31.0 s
+
+# ── 3. result
+k = 2, Φ = 0.2000π:  T* = 9.2790   infidelity = 9.94e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 929 α samples on [0, 9.2790], α(0) = -2.067128, α(T) - α(0) = -7.084205
+────────────────────────────────────────
+k = 2, Φ = 0.2000π:  T* = 9.2790   infidelity = 9.94e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.2pi  T* = 9.2790  φ = 9.94e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.175pi ══
+Setup finished: k = 2, Φ = 0.175π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.1750π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       1.80     9.0753    5.450e-07  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1       2.23     9.1089    5.450e-07    2.318e-10  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 2.2 s, sum of runs 2.2 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [2.2 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+   9.1089     9.1046    9.982e-09  ok      yes
+  from gate at T = 9.1089 → T* = 9.1046, φ = 9.98e-09
+# descent wall 13.9 s
+
+# ── 3. result
+k = 2, Φ = 0.1750π:  T* = 9.1046   infidelity = 9.98e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 912 α samples on [0, 9.1046], α(0) = -2.097065, α(T) - α(0) = -7.247294
+────────────────────────────────────────
+k = 2, Φ = 0.1750π:  T* = 9.1046   infidelity = 9.98e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.175pi  T* = 9.1046  φ = 9.98e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.15pi ══
+Setup finished: k = 2, Φ = 0.15π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.1500π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       1.20     8.8790    3.687e-07  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1       1.63     8.9100    3.687e-07    6.361e-11  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 1.6 s, sum of runs 1.6 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [1.6 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+   8.9100     8.9052    9.821e-09  ok      yes
+  from gate at T = 8.9100 → T* = 8.9052, φ = 9.82e-09
+# descent wall 36.4 s
+
+# ── 3. result
+k = 2, Φ = 0.1500π:  T* = 8.9052   infidelity = 9.82e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 892 α samples on [0, 8.9052], α(0) = -2.103155, α(T) - α(0) = -7.466751
+────────────────────────────────────────
+k = 2, Φ = 0.1500π:  T* = 8.9052   infidelity = 9.82e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.15pi  T* = 8.9052  φ = 9.82e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.125pi ══
+Setup finished: k = 2, Φ = 0.125π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.1250π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       1.59     8.6496    2.329e-07  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1       2.04     8.6777    2.329e-07    7.339e-11  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 2.0 s, sum of runs 2.0 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [2.0 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+   8.6777     8.6722    9.986e-09  ok      yes
+  from gate at T = 8.6777 → T* = 8.6722, φ = 9.99e-09
+# descent wall 20.5 s
+
+# ── 3. result
+k = 2, Φ = 0.1250π:  T* = 8.6722   infidelity = 9.99e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 869 α samples on [0, 8.6722], α(0) = -2.109850, α(T) - α(0) = -7.695518
+────────────────────────────────────────
+k = 2, Φ = 0.1250π:  T* = 8.6722   infidelity = 9.99e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.125pi  T* = 8.6722  φ = 9.99e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.1pi ══
+Setup finished: k = 2, Φ = 0.1π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.1000π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       1.23     8.3735    1.332e-07  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1       1.69     8.3987    1.332e-07    5.433e-11  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 1.7 s, sum of runs 1.7 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [1.7 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+   8.3987     8.3921    9.924e-09  ok      yes
+  from gate at T = 8.3987 → T* = 8.3921, φ = 9.92e-09
+# descent wall 29.1 s
+
+# ── 3. result
+k = 2, Φ = 0.1000π:  T* = 8.3921   infidelity = 9.92e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 841 α samples on [0, 8.3921], α(0) = -2.105168, α(T) - α(0) = -7.938294
+────────────────────────────────────────
+k = 2, Φ = 0.1000π:  T* = 8.3921   infidelity = 9.92e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.1pi  T* = 8.3921  φ = 9.92e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.09pi ══
+Setup finished: k = 2, Φ = 0.09π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.0900π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       1.11     8.2452    1.024e-07  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1       1.59     8.2691    1.024e-07    6.513e-11  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 1.6 s, sum of runs 1.6 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [1.6 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+   8.2691     8.2620    9.900e-09  ok      yes
+  from gate at T = 8.2691 → T* = 8.2620, φ = 9.90e-09
+# descent wall 23.8 s
+
+# ── 3. result
+k = 2, Φ = 0.0900π:  T* = 8.2620   infidelity = 9.90e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 828 α samples on [0, 8.2620], α(0) = -2.107476, α(T) - α(0) = -8.039440
+────────────────────────────────────────
+k = 2, Φ = 0.0900π:  T* = 8.2620   infidelity = 9.90e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.09pi  T* = 8.2620  φ = 9.90e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.08pi ══
+Setup finished: k = 2, Φ = 0.08π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.0800π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       1.16     8.1035    7.641e-08  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1      11.11     8.1260    7.641e-08    6.546e-11  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 11.1 s, sum of runs 11.1 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [11.1 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+   8.1260     8.1182    9.984e-09  ok      yes
+  from gate at T = 8.1260 → T* = 8.1182, φ = 9.98e-09
+# descent wall 31.6 s
+
+# ── 3. result
+k = 2, Φ = 0.0800π:  T* = 8.1182   infidelity = 9.98e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 813 α samples on [0, 8.1182], α(0) = -2.107770, α(T) - α(0) = -8.144186
+────────────────────────────────────────
+k = 2, Φ = 0.0800π:  T* = 8.1182   infidelity = 9.98e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.08pi  T* = 8.1182  φ = 9.98e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.07pi ══
+Setup finished: k = 2, Φ = 0.07π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.0700π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       2.36     7.9447    5.466e-08  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1       2.96     7.9657    5.466e-08    9.082e-11  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 3.0 s, sum of runs 3.0 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [3.0 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+   7.9657     7.9571    9.908e-09  ok      yes
+  from gate at T = 7.9657 → T* = 7.9571, φ = 9.91e-09
+# descent wall 18.8 s
+
+# ── 3. result
+k = 2, Φ = 0.0700π:  T* = 7.9571   infidelity = 9.91e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 797 α samples on [0, 7.9571], α(0) = -2.142410, α(T) - α(0) = -8.202134
+────────────────────────────────────────
+k = 2, Φ = 0.0700π:  T* = 7.9571   infidelity = 9.91e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.07pi  T* = 7.9571  φ = 9.91e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.06pi ══
+Setup finished: k = 2, Φ = 0.06π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.0600π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       1.31     7.7646    3.727e-08  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1      20.93     7.7842    3.727e-08    3.571e-11  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 20.9 s, sum of runs 20.9 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [20.9 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+   7.7842     7.7744    9.940e-09  ok      yes
+  from gate at T = 7.7842 → T* = 7.7744, φ = 9.94e-09
+# descent wall 39.6 s
+
+# ── 3. result
+k = 2, Φ = 0.0600π:  T* = 7.7744   infidelity = 9.94e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 779 α samples on [0, 7.7744], α(0) = -2.148846, α(T) - α(0) = -8.313447
+────────────────────────────────────────
+k = 2, Φ = 0.0600π:  T* = 7.7744   infidelity = 9.94e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.06pi  T* = 7.7744  φ = 9.94e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.05pi ══
+Setup finished: k = 2, Φ = 0.05π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.0500π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       1.22     7.5558    2.377e-08  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1       1.74     7.5737    2.377e-08    4.126e-11  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 1.7 s, sum of runs 1.7 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [1.7 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+   7.5737     7.5625    9.941e-09  ok      yes
+  from gate at T = 7.5737 → T* = 7.5625, φ = 9.94e-09
+# descent wall 71.4 s
+
+# ── 3. result
+k = 2, Φ = 0.0500π:  T* = 7.5625   infidelity = 9.94e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 758 α samples on [0, 7.5625], α(0) = -2.150773, α(T) - α(0) = -8.429873
+────────────────────────────────────────
+k = 2, Φ = 0.0500π:  T* = 7.5625   infidelity = 9.94e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.05pi  T* = 7.5625  φ = 9.94e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.04pi ══
+Setup finished: k = 2, Φ = 0.04π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.0400π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       1.43     7.3064    1.373e-08  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1       1.93     7.3226    1.373e-08    2.257e-11  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 1.9 s, sum of runs 1.9 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [1.9 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+   7.3226     7.3092    9.938e-09  ok      yes
+  from gate at T = 7.3226 → T* = 7.3092, φ = 9.94e-09
+# descent wall 46.1 s
+
+# ── 3. result
+k = 2, Φ = 0.0400π:  T* = 7.3092   infidelity = 9.94e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 733 α samples on [0, 7.3092], α(0) = -2.150252, α(T) - α(0) = -8.551579
+────────────────────────────────────────
+k = 2, Φ = 0.0400π:  T* = 7.3092   infidelity = 9.94e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.04pi  T* = 7.3092  φ = 9.94e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.03pi ══
+Setup finished: k = 2, Φ = 0.03π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.0300π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       2.06     6.9951    6.780e-09  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1      13.77     7.0093    6.780e-09    1.419e-11  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 13.8 s, sum of runs 13.8 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [13.8 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+   7.0093     6.9925    9.959e-09  ok      yes
+  from gate at T = 7.0093 → T* = 6.9925, φ = 9.96e-09
+# descent wall 34.1 s
+
+# ── 3. result
+k = 2, Φ = 0.0300π:  T* = 6.9925   infidelity = 9.96e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 701 α samples on [0, 6.9925], α(0) = -2.151911, α(T) - α(0) = -8.674266
+────────────────────────────────────────
+k = 2, Φ = 0.0300π:  T* = 6.9925   infidelity = 9.96e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.03pi  T* = 6.9925  φ = 9.96e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.02pi ══
+Setup finished: k = 2, Φ = 0.02π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.0200π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       2.89     6.5760    2.514e-09  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1       4.89     6.5878    2.514e-09    1.083e-11  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 4.9 s, sum of runs 4.9 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [4.9 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+   6.5878     6.5645    9.998e-09  ok      yes
+  from gate at T = 6.5878 → T* = 6.5645, φ = 1.00e-08
+# descent wall 73.4 s
+
+# ── 3. result
+k = 2, Φ = 0.0200π:  T* = 6.5645   infidelity = 1.00e-08   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 658 α samples on [0, 6.5645], α(0) = -2.161942, α(T) - α(0) = -8.778761
+────────────────────────────────────────
+k = 2, Φ = 0.0200π:  T* = 6.5645   infidelity = 1.00e-08   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.02pi  T* = 6.5645  φ = 1.00e-08  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+
+══ n_qubits = 3, Φ = 0.01pi ══
+Setup finished: k = 2, Φ = 0.01π, 16 threads, d = 10
+# C-Φ control search, k = 2 control qubits (n_qubits = 3), Φ = 0.0100π
+# generator_fn = construct_HJB_generators, dt = 0.01, T window [2.0, 13.0], n_random = 0, seed = 1
+# success_tol = 1e-04 (a random start counts as a gate), refine_tol = 1e-08 (threshold of the descent)
+# stall_iters = 200, stall_rel = 1e-04 (a run stops when J does not improve by more than this for that many iterations)
+#
+# ── 1. random starts (in parallel) in batches of 0, until 1 hit(s) of φ < 0.0001 or 1 runs
+# run   wall/s      T        infidelity   status  gate
+1 warm start(s) before the random ones
+   1       7.62     5.9107    4.880e-10  ok      yes
+
+# polished runs: raw infidelity → polished (w = 0)
+# run   wall/s      T        φ raw        φ polished   status
+   1       7.65     5.9107    4.880e-10    4.880e-10  ok    
+
+# 1 runs (1 batches, stopped on the 1-hit target): 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 aborted on stall, 0 on the 50 s limit   [wall 7.6 s, sum of runs 7.6 s]
+random starts: 1 runs, 1/1 = 100.0% reached φ < 1e-04; 1 promoted, 0 stalled, 0 timed out   [7.6 s]
+
+# ── 2. descent: lower T from the 1 shortest distinct gates until the gate fails at refine_tol = 1.0e-8
+# start T    T*        infidelity   status  passes
+   5.9107     5.8732    9.044e-09  ok      yes
+  from gate at T = 5.9107 → T* = 5.8732, φ = 9.04e-09
+# descent wall 189.5 s
+
+# ── 3. result
+k = 2, Φ = 0.0100π:  T* = 5.8732   infidelity = 9.04e-09   threshold 1e-08: met
+# success chance of the random starts: 1/1 = 100.0% (φ < 1e-04, T window [2, 13])
+# 589 α samples on [0, 5.8732], α(0) = -7.966427, α(T) - α(0) = -8.843727
+────────────────────────────────────────
+k = 2, Φ = 0.0100π:  T* = 5.8732   infidelity = 9.04e-09   success chance = 100.0% (1/1, φ < 1e-04)
+[n=3] Φ = 0.01pi  T* = 5.8732  φ = 9.04e-09  gate = true  source = warm  cold hits 0/0  (warm accepted: gate with T* below the previous phase)
+[n=3] 46/46 phases reached φ < 1e-08; 45 warm-accepted; saved in /home/rokas/MEP/dev/../res/cphase_n3

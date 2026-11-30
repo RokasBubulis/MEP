@@ -1,0 +1,4 @@
+# C-Φ, n_qubits = 4 (k = 3 control qubits): Φ/π  T*Ω  infidelity  gate  random starts needed (0 = warm start only)  random starts that reached the gate
+1.0000  11.7785  9.83e-09  true   0  0
+#     └ Φ = π above is the cold anchor (dev/find_first_gate.jl, fixed-T screening + long polish)
+0.9500  11.7660  5.97e-12  true   0  0
